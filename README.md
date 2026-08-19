@@ -18,3 +18,7 @@ The project uses a `src` layout and includes tests and a sample student grade da
 ## Repository
 
 This project is hosted on GitHub.
+
+## Development
+
+Changes are managed with Git and synchronized with GitHub.

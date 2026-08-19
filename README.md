@@ -14,3 +14,7 @@ uv run grades
 ## Project Structure
 
 The project uses a `src` layout and includes tests and a sample student grade dataset.
+
+## Repository
+
+This project is hosted on GitHub.

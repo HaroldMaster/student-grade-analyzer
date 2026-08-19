@@ -11,3 +11,6 @@ uv run grades
 
 - Python 3.13
 - uv
+## Project Structure
+
+The project uses a `src` layout and includes tests and a sample student grade dataset.
